@@ -1,0 +1,153 @@
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        background-image: url("multimedia\ css2/cancha de futbol.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+    
+    
+    
+    
+    
+    .container1 h1{
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+            background-image: url('../multimedia css2/cancha de futbol.jpeg');
+            
+        }
+         
+        .card{
+               display: inline-block;
+               vertical-align: top;
+               margin: 1.5em;
+               width: 250px;
+               height: 500px;
+               padding: 2em;
+               transition: transform 0.3s, box-shadow 0.3s;
+               border-radius: 12px;
+               box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+               text-align: center;
+               font-weight: bold;
+               position: relative;
+               overflow: hidden;
+
+        }
+        .card img{
+            width: 100%;
+            height: 250px;
+            object-fit:contain;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+
+    
+
+        .card h1 {
+            font-family: 'Arial Black', Arial, sans-serif;
+            color: #d41414;
+            margin-bottom: 16px;
+        }
+        .card h3 {
+            color: #007bff; /* Título azul oscuro */
+            margin-bottom: 12px;
+        }
+        .card p {
+            color: #ee0f0f; /* Texto gris */
+            background-image: url('../multimedia css2/images.jpg');
+            margin-bottom: 16px;
+        }
+
+
+        .card button {
+            background-color: #e67e22; /* Botón naranja */
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .card button:hover {
+            background-color: #be610f; /* Naranja oscuro */
+        }
+
+        .card1 {
+            
+            ackground-color: #ffffff; /* Fondo azul claro */
+            border: 2px solid #4a90e2; /* Borde azul */
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #b0c4de;
+            padding: 24px;
+            margin: 20px auto;
+            max-width: 350px;
+
+        }
+
+        .card2 {
+
+            border: 2px solid #4a90e2; /* Borde azul */
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #b0c4de;
+            padding: 24px;
+            margin: 20px auto;
+            max-width: 350px;
+
+
+
+        }
+
+         .card3 {
+
+            border: 2px solid #4a90e2; /* Borde azul */
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #b0c4de;
+            padding: 24px;
+            margin: 20px auto;
+            max-width: 350px;
+
+           
+         }
+            .card4 {
+    
+                border: 2px solid #4a90e2; /* Borde azul */
+                border-radius: 12px;
+                box-shadow: 0 4px 12px #b0c4de;
+                padding: 24px;
+                margin: 20px auto;
+                max-width: 350px;
+            }
+
+             .card5 {
+    
+                border: 2px solid #4a90e2; /* Borde azul */
+                border-radius: 12px;
+                box-shadow: 0 4px 12px #b0c4de;
+                padding: 24px;
+                margin: 20px auto;
+                max-width: 350px;
+            }
+
+            .card5 img{
+                width: 350px;
+            }
+
+            .card4 img{
+                width: 350px;
+            } 
+
+            .card3 img{
+                width: 350px;
+            } 
+
+             .card2 img{
+                width: 350px;
+            } 
+
+             .card1 img{
+                width: 350px;
+            }
